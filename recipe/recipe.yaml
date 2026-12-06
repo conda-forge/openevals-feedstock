@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.5"
+  version: "0.2.6"
 
 package:
   name: openevals
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/openevals/openevals-${{ version }}.tar.gz
-  sha256: faa9059142654735ff1f5687a970928f781ba92b59ffdf6681182e2d07490d5a
+  sha256: 5cdbc2a2f0797ba29e251e425ca68d274bc843544f13be948c691642c861c819
 
 build:
   number: 0
